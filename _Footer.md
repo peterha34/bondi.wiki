@@ -1,1 +1,1 @@
-hey guys
+This wiki contains documentation of on how each module of the Waste Treatment System should work.
